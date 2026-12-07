@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Podcasts sobre compras</title>
+    <link>https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/</link>
+    <language>es-MX</language>
+    <description>Consejos prácticos para comprar tecnología sin que te vean la cara</description>
+    <managingEditor>adrianvillaaceves@gmail.com (Adrián Villa)</managingEditor>
+    <itunes:author>Adrián Villa</itunes:author>
+    <itunes:summary>Consejos prácticos para comprar tecnología sin que te vean la cara</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Adrián Villa</itunes:name>
+      <itunes:email>adrianvillaaceves@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Cómo comprar un iPhone usado sin que te vean la cara</title>
+      <description>Perlita y Alex explican cómo revisar un iPhone usado antes de pagar: bloqueo de activación, IMEI, batería, piezas originales y precios de referencia en México.</description>
+      <pubDate>Sat, 21 Nov 2026 20:13:50 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-comprar-un-iphone-usado-sin-que-te-vean-la-cara-2026-11-21.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-comprar-un-iphone-usado-sin-que-te-vean-la-cara-2026-11-21.mp3" length="3550117" type="audio/mpeg" />
+      <itunes:duration>443</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cómo comprar una consola usada sin que te estafen</title>
+      <description>Perlita y Alex explican cómo comprar un PS5 o Xbox usado sin caer en estafas: señales de alerta en el anuncio, la revisión de quince minutos en persona y cómo pagar sin arriesgar tu dinero.</description>
+      <pubDate>Mon, 23 Nov 2026 14:47:22 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-comprar-una-consola-usada-sin-que-te-estafen-2026-11-23.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-comprar-una-consola-usada-sin-que-te-estafen-2026-11-23.mp3" length="3797797" type="audio/mpeg" />
+      <itunes:duration>474</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cyber Monday: cómo cazar descuentos reales en tecnología</title>
+      <description>Perlita y Alex explican cómo distinguir una oferta real de una falsa en Cyber Monday y fin de año: el precio normal, la herramienta de Profeco, el vendedor, los meses sin intereses, la garantía y cómo comprar sin impulso.</description>
+      <pubDate>Mon, 30 Nov 2026 14:49:05 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/cyber-monday-como-cazar-descuentos-reales-en-tecnologia-2026-11-30.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/cyber-monday-como-cazar-descuentos-reales-en-tecnologia-2026-11-30.mp3" length="4919166" type="audio/mpeg" />
+      <itunes:duration>612</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cómo dar tu celular a cuenta sin perder dinero</title>
+      <description>Perlita y Alex explican cómo dar tu celular a cuenta sin perder dinero: cuánto vale tu equipo usado, qué determina su precio, cómo prepararlo antes de entregarlo y los errores que te pueden costar miles de pesos.</description>
+      <pubDate>Mon, 07 Dec 2026 14:54:08 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-dar-tu-celular-a-cuenta-sin-perder-dinero-2026-12-07.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/como-dar-tu-celular-a-cuenta-sin-perder-dinero-2026-12-07.mp3" length="9337854" type="audio/mpeg" />
+      <itunes:duration>582</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
