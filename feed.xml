@@ -57,5 +57,15 @@
       <itunes:duration>582</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>GTA VI físico sin disco y la lista falsa de GTA VI Online</title>
+      <description>Perlita y Alex explican por qué la caja física de GTA VI no trae disco, qué incluye y qué no, y por qué la lista viral de GTA VI Online es falsa.</description>
+      <pubDate>Wed, 09 Dec 2026 14:44:54 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/gta-vi-fisico-sin-disco-y-la-lista-falsa-de-gta-vi-online-2026-12-09.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/gta-vi-fisico-sin-disco-y-la-lista-falsa-de-gta-vi-online-2026-12-09.mp3" length="10408830" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/gta-vi-fisico-sin-disco-y-la-lista-falsa-de-gta-vi-online-2026-12-09.jpg" />
+      <itunes:duration>649</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
