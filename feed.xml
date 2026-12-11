@@ -67,5 +67,15 @@
       <itunes:duration>649</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>El iPhone Duo se rompe solo y Apple ya lo reconoció</title>
+      <description>Perlita y Alex explican por qué se rompe la pantalla del iPhone Duo plegable, qué reconoció Apple, cómo cambió tres veces su política de reparación y qué hacer si te toca uno con la falla.</description>
+      <pubDate>Fri, 11 Dec 2026 14:44:58 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/el-iphone-duo-se-rompe-solo-y-apple-ya-lo-reconocio-2026-12-11.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/el-iphone-duo-se-rompe-solo-y-apple-ya-lo-reconocio-2026-12-11.mp3" length="8744190" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/el-iphone-duo-se-rompe-solo-y-apple-ya-lo-reconocio-2026-12-11.jpg" />
+      <itunes:duration>545</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
