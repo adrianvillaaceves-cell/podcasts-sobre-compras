@@ -97,5 +97,15 @@
       <itunes:duration>504</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Te cobran por jugar en línea: la renta escondida de tu consola</title>
+      <description>Perlita y Alex hacen la cuenta completa de Game Pass y PlayStation Plus en México: Xbox bajó el precio pero quitó Call of Duty el día uno y puso tope a la nube, Sony cerró su app de PC sin bajar el precio y el IVA se esconde hasta la caja. ¿Estás pagando por jugar o solo por no perder lo que ya tenías?</description>
+      <pubDate>Fri, 18 Dec 2026 15:27:17 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/te-cobran-por-jugar-en-linea-la-renta-escondida-de-tu-consola-2026-12-18.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/te-cobran-por-jugar-en-linea-la-renta-escondida-de-tu-consola-2026-12-18.mp3" length="9365732" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/te-cobran-por-jugar-en-linea-la-renta-escondida-de-tu-consola-2026-12-18.jpg" />
+      <itunes:duration>584</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
