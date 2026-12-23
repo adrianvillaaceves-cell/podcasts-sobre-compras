@@ -117,5 +117,15 @@
       <itunes:duration>664</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>La tienda no existe: estafas con IA que venden consolas fantasmas</title>
+      <description>Perlita y Alex explican las estafas navideñas con inteligencia artificial: tiendas falsas, reseñas inventadas e influencers clonados que venden consolas y celulares que nunca llegan, y cómo verificar antes de pagar.</description>
+      <pubDate>Wed, 23 Dec 2026 14:44:10 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-tienda-no-existe-estafas-con-ia-que-venden-consolas-fantasmas-2026-12-23.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-tienda-no-existe-estafas-con-ia-que-venden-consolas-fantasmas-2026-12-23.mp3" length="8153828" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-tienda-no-existe-estafas-con-ia-que-venden-consolas-fantasmas-2026-12-23.jpg" />
+      <itunes:duration>508</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
