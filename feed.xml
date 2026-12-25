@@ -127,5 +127,15 @@
       <itunes:duration>508</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+  <item>
+      <title>¿La consola es la culpable? El gobierno culpa a los videojuegos en Navidad</title>
+      <description>Perlita y Alex debaten el mensaje navideño de la Secretaría de Gobernación que metió los videojuegos entre las causas de la violencia, qué dice la ciencia, el impuesto del ocho por ciento que no pudieron cobrar y el riesgo real: el chat sin supervisión. Guía práctica para regalar consola o celular en Navidad y Reyes sin sustos.</description>
+      <pubDate>Fri, 25 Dec 2026 14:44:00 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-consola-es-la-culpable-el-gobierno-culpa-a-los-videojuegos-en-navidad-2026-12-25.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-consola-es-la-culpable-el-gobierno-culpa-a-los-videojuegos-en-navidad-2026-12-25.mp3" length="9860708" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/la-consola-es-la-culpable-el-gobierno-culpa-a-los-videojuegos-en-navidad-2026-12-25.jpg" />
+      <itunes:duration>614</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
