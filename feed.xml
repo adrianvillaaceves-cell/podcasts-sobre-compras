@@ -146,5 +146,15 @@
       <itunes:duration>574</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Apple paga 250 millones por la Siri que te vendió y no llegó</title>
+      <description>Perlita y Alex explican el acuerdo de 250 millones de dólares de Apple por la Siri con inteligencia artificial anunciada para el iPhone 15 Pro y 16 que no llegó a tiempo: quién puede cobrar entre 25 y 95 dólares, por qué México queda fuera, el plazo que venció el 21 de diciembre y cómo no volver a pagar por una función que todavía no existe.</description>
+      <pubDate>Wed, 30 Dec 2026 14:45:18 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/apple-paga-250-millones-por-la-siri-que-te-vendio-y-no-llego-2026-12-30.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/apple-paga-250-millones-por-la-siri-que-te-vendio-y-no-llego-2026-12-30.mp3" length="9102692" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/apple-paga-250-millones-por-la-siri-que-te-vendio-y-no-llego-2026-12-30.jpg" />
+      <itunes:duration>567</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
