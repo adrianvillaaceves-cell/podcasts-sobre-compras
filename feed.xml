@@ -156,5 +156,15 @@
       <itunes:duration>567</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
+    <item>
+      <title>Tu WhatsApp no muere hoy: la lista viral que te quiere vender otro celular</title>
+      <description>Perlita y Alex desmienten la lista viral de celulares que supuestamente se quedan sin WhatsApp el 1 de enero de 2027: no hay corte nuevo, los requisitos reales son Android 6.0 e iOS 15.5, y lo que sí cambia en enero es el bloqueo temporal de iPhone con iOS vulnerable hasta actualizar. Guía práctica para revisar tu versión, no caer en estafas de Reyes y comprar por años de actualizaciones, no por pánico.</description>
+      <pubDate>Fri, 01 Jan 2027 14:44:31 GMT</pubDate>
+      <guid isPermaLink="true">https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/tu-whatsapp-no-muere-hoy-la-lista-viral-que-te-quiere-vender-otro-celular-2027-01-01.mp3</guid>
+      <enclosure url="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/tu-whatsapp-no-muere-hoy-la-lista-viral-que-te-quiere-vender-otro-celular-2027-01-01.mp3" length="9788132" type="audio/mpeg" />
+      <itunes:image href="https://adrianvillaaceves-cell.github.io/podcasts-sobre-compras/episodes/tu-whatsapp-no-muere-hoy-la-lista-viral-que-te-quiere-vender-otro-celular-2027-01-01.jpg" />
+      <itunes:duration>610</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
   </channel>
 </rss>
